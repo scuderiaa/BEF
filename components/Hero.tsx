@@ -69,13 +69,17 @@ export default function Hero() {
 
         <motion.div
           variants={itemVariants}
-          className="text-xl md:text-2xl mb-8 max-w-2xl mx-auto"
+          className="text-xl md:text-2xl mb-8 max-w-2xl mx-auto text-gray-300"
         >
           <DecryptText
-  text="Unir, encadrer et élever les talents du gaming burundais. Découvrez les opportunités locales, régionales et internationales."
-  animateOn="view"
-  revealDirection="center"
-/>
+            text="Unir, encadrer et élever les talents du gaming burundais. Découvrez les opportunités locales, régionales et internationales."
+            animateOn="view"
+            revealDirection="center"
+            sequential={true}
+            speed={30}
+            className="text-gray-300"
+            encryptedClassName="text-gray-500"
+          />
         {/* <ShinyText 
   text="Unir, encadrer et élever les talents du gaming burundais. Découvrez les opportunités locales, régionales et internationales." 
   disabled={false} 
