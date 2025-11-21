@@ -1,6 +1,6 @@
 'use client'
 
-import Hyperspeed from './Hyperspeed';
+import Hyperspeed from './animations/Hyperspeed';
 const Header = () => {
   return (
     <div className="w-full h-screen">

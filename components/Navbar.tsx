@@ -4,7 +4,8 @@ import { useState } from 'react';
 import Link from 'next/link';
 import { Menu, X } from 'lucide-react';
 import { motion } from 'framer-motion';
-
+import logo from '../public/logo.png';
+import Image from 'next/image';
 export default function Navbar() {
   const [isOpen, setIsOpen] = useState(false);
 
@@ -23,10 +24,10 @@ export default function Navbar() {
         <div className="flex justify-between items-center h-16">
           {/* Logo */}
           <Link href="/" className="flex items-center space-x-2">
-            <div className="w-10 h-10 bg-linear-to-r from-[#ff006e] to-[#00d9ff] rounded-lg flex items-center justify-center">
-              <span className="text-white font-bold text-lg">F</span>
+            <div className="w-10 h-10  items-center justify-center">
+              <span className=""><Image src={logo} alt="BEF Logo" width={40} height={40} /></span>
             </div>
-            <span className="hidden sm:inline text-white font-bold text-lg">FEB</span>
+            <span className="hidden sm:inline text-white font-bold text-lg">BEF</span>
           </Link>
 
           {/* Desktop Menu */}

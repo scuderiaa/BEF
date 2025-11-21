@@ -2,8 +2,9 @@
 
 import { motion } from 'framer-motion';
 import Link from 'next/link';
-import { ArrowRight } from 'lucide-react';
-import TrueFocus from './TrueFocus';
+import { ArrowRight, Shield } from 'lucide-react';
+import TrueFocus from './animations/TrueFocus';
+import DecryptText from './animations/DecryptText';
 export default function Hero() {
   const containerVariants = {
     hidden: { opacity: 0 },
@@ -44,7 +45,7 @@ export default function Hero() {
         {/* Badge */}
         <motion.div variants={itemVariants} className="mb-6">
           <span className="inline-block px-4 py-2 bg-white/10 backdrop-blur-md border border-white/20 rounded-full text-sm font-semibold text-transparent bg-clip-text bg-linear-to-r from-[#ff006e] to-[#00d9ff]">
-            🎮 Bienvenue à FESPOBU
+            🎮 Bienvenue à BEF
           </span>
         </motion.div>
 
@@ -66,15 +67,22 @@ export default function Hero() {
           </span>
         </motion.h1>
 
-        {/* Subtitle */}
-        <motion.p
+        <motion.div
           variants={itemVariants}
-          className="text-xl md:text-2xl text-gray-300 mb-8 max-w-2xl mx-auto"
+          className="text-xl md:text-2xl mb-8 max-w-2xl mx-auto"
         >
-          Unir, encadrer et élever les talents du gaming burundais. Découvrez les opportunités locales, régionales et internationales.
-        </motion.p>
-
-        {/* CTA Buttons */}
+          <DecryptText
+  text="Unir, encadrer et élever les talents du gaming burundais. Découvrez les opportunités locales, régionales et internationales."
+  animateOn="view"
+  revealDirection="center"
+/>
+        {/* <ShinyText 
+  text="Unir, encadrer et élever les talents du gaming burundais. Découvrez les opportunités locales, régionales et internationales." 
+  disabled={false} 
+  speed={3} 
+  className='text-red-100' 
+/>    */}
+        </motion.div>
         <motion.div
           variants={itemVariants}
           className="flex flex-col sm:flex-row gap-4 justify-center mb-12"
