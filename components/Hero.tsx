@@ -2,9 +2,10 @@
 
 import { motion } from 'framer-motion';
 import Link from 'next/link';
-import { ArrowRight, Shield } from 'lucide-react';
+import { ArrowRight, Gamepad2, Shield } from 'lucide-react';
 import TrueFocus from './animations/TrueFocus';
 import DecryptText from './animations/DecryptText';
+import ShinyText from './animations/ShinyText';
 export default function Hero() {
   const containerVariants = {
     hidden: { opacity: 0 },
@@ -43,9 +44,9 @@ export default function Hero() {
         className="relative z-10 max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center"
       >
         {/* Badge */}
-        <motion.div variants={itemVariants} className="mb-6">
-          <span className="inline-block px-4 py-2 bg-white/10 backdrop-blur-md border border-white/20 rounded-full text-sm font-semibold text-transparent bg-clip-text bg-linear-to-r from-[#ff006e] to-[#00d9ff]">
-            🎮 Bienvenue à BEF
+        <motion.div variants={itemVariants} className="mb-6 flex items-center justify-center ">
+          <span className="inline-block px-4 py-2 bg-white/10 backdrop-blur-md border border-white/20 rounded-full text-sm font-semibold text-transparent bg-clip-text bg-linear-to-r from-[#ff006e] to-[#00d9ff] ">
+            <Gamepad2 className="inline-block mr-2 text-red-300"/> Bienvenue à BEF
           </span>
         </motion.div>
 
@@ -76,16 +77,11 @@ export default function Hero() {
             animateOn="view"
             revealDirection="center"
             sequential={true}
-            speed={30}
+            speed={10}
             className="text-gray-300"
             encryptedClassName="text-gray-500"
           />
-        {/* <ShinyText 
-  text="Unir, encadrer et élever les talents du gaming burundais. Découvrez les opportunités locales, régionales et internationales." 
-  disabled={false} 
-  speed={3} 
-  className='text-red-100' 
-/>    */}
+        
         </motion.div>
         <motion.div
           variants={itemVariants}
@@ -95,6 +91,7 @@ export default function Hero() {
             href="/membership"
             className="px-8 py-4 bg-linear-to-r from-[#ff006e] to-[#00d9ff] text-white rounded-lg font-semibold hover:shadow-2xl hover:shadow-[#ff006e]/50 transition-all duration-300 flex items-center justify-center gap-2 group"
           >
+            
             Devenir membre
             <ArrowRight className="group-hover:translate-x-1 transition-transform" size={20} />
           </Link>
@@ -102,6 +99,7 @@ export default function Hero() {
             href="/events"
             className="px-8 py-4 bg-white/10 backdrop-blur-md border border-white/20 text-white rounded-lg font-semibold hover:bg-white/20 transition-all duration-300 flex items-center justify-center gap-2"
           >
+          
             S'inscrire à un événement
             <ArrowRight size={20} />
           </Link>

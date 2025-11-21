@@ -11,7 +11,7 @@ export default function Navbar() {
 
   const navItems = [
     { label: 'Accueil', href: '/' },
-    { label: 'La Fédération', href: '/federation' },
+    { label: 'À propos de Nous', href: '/federation' },
     { label: 'Compétitions', href: '/competitions' },
     { label: 'Événements', href: '/events' },
     { label: 'Adhésion', href: '/membership' },
