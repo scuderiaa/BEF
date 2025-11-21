@@ -18,15 +18,15 @@ export default function Navbar() {
   ];
 
   return (
-    <nav className="fixed top-0 w-full z-50 bg-gradient-to-b from-[#0f0f1e] via-[#0f0f1e] to-transparent">
+    <nav className="fixed top-0 w-full z-50 bg-linear-to-b from-[#0f0f1e] via-[#0f0f1e] to-transparent">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex justify-between items-center h-16">
           {/* Logo */}
           <Link href="/" className="flex items-center space-x-2">
-            <div className="w-10 h-10 bg-gradient-to-r from-[#ff006e] to-[#00d9ff] rounded-lg flex items-center justify-center">
+            <div className="w-10 h-10 bg-linear-to-r from-[#ff006e] to-[#00d9ff] rounded-lg flex items-center justify-center">
               <span className="text-white font-bold text-lg">F</span>
             </div>
-            <span className="hidden sm:inline text-white font-bold text-lg">FESPOBU</span>
+            <span className="hidden sm:inline text-white font-bold text-lg">FEB</span>
           </Link>
 
           {/* Desktop Menu */}
@@ -38,7 +38,7 @@ export default function Navbar() {
                 className="px-3 py-2 text-sm font-medium text-gray-300 hover:text-white transition-colors relative group"
               >
                 {item.label}
-                <span className="absolute bottom-0 left-0 w-0 h-0.5 bg-gradient-to-r from-[#ff006e] to-[#00d9ff] group-hover:w-full transition-all duration-300" />
+                <span className="absolute bottom-0 left-0 w-0 h-0.5 bg-linear-to-r from-[#ff006e] to-[#00d9ff] group-hover:w-full transition-all duration-300" />
               </Link>
             ))}
           </div>
@@ -47,7 +47,7 @@ export default function Navbar() {
           <div className="hidden md:flex items-center space-x-4">
             <Link
               href="/membership"
-              className="px-6 py-2 bg-gradient-to-r from-[#ff006e] to-[#00d9ff] text-white rounded-lg font-semibold hover:shadow-lg hover:shadow-[#ff006e]/50 transition-all duration-300"
+              className="px-6 py-2 bg-linear-to-r from-[#ff006e] to-[#00d9ff] text-white rounded-lg font-semibold hover:shadow-lg hover:shadow-[#ff006e]/50 transition-all duration-300"
             >
               Rejoindre
             </Link>
@@ -82,7 +82,7 @@ export default function Navbar() {
             ))}
             <Link
               href="/membership"
-              className="block px-3 py-2 bg-gradient-to-r from-[#ff006e] to-[#00d9ff] text-white rounded-lg font-semibold text-center"
+              className="block px-3 py-2 bg-linear-to-r from-[#ff006e] to-[#00d9ff] text-white rounded-lg font-semibold text-center"
               onClick={() => setIsOpen(false)}
             >
               Rejoindre

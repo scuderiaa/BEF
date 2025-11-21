@@ -3,7 +3,7 @@
 import { motion } from 'framer-motion';
 import Link from 'next/link';
 import { ArrowRight } from 'lucide-react';
-
+import TrueFocus from './TrueFocus';
 export default function Hero() {
   const containerVariants = {
     hidden: { opacity: 0 },
@@ -43,7 +43,7 @@ export default function Hero() {
       >
         {/* Badge */}
         <motion.div variants={itemVariants} className="mb-6">
-          <span className="inline-block px-4 py-2 bg-white/10 backdrop-blur-md border border-white/20 rounded-full text-sm font-semibold text-transparent bg-clip-text bg-gradient-to-r from-[#ff006e] to-[#00d9ff]">
+          <span className="inline-block px-4 py-2 bg-white/10 backdrop-blur-md border border-white/20 rounded-full text-sm font-semibold text-transparent bg-clip-text bg-linear-to-r from-[#ff006e] to-[#00d9ff]">
             🎮 Bienvenue à FESPOBU
           </span>
         </motion.div>
@@ -51,12 +51,18 @@ export default function Hero() {
         {/* Main Title */}
         <motion.h1
           variants={itemVariants}
-          className="text-5xl md:text-7xl font-bold mb-6 leading-tight"
+          className="text-5xl md:text-5xl font-bold mb-6 leading-tight"
         >
-          <span className="text-white">Fédération des Sports</span>
-          <br />
-          <span className="text-transparent bg-clip-text bg-gradient-to-r from-[#ff006e] via-[#00d9ff] to-[#ffd60a]">
-            Électroniques du Burundi
+          <span className='font-press-start text-red-400 bg-clip-text bg-linear-to-r from-[#ff006e] to-[#00d9ff]'>
+        <TrueFocus  
+      sentence="Burundi Esports Federation"
+      manualMode={false}
+      blurAmount={4}
+      borderColor="green"
+      animationDuration={0.5}
+      pauseBetweenAnimations={1}
+/>
+         
           </span>
         </motion.h1>
 
@@ -75,7 +81,7 @@ export default function Hero() {
         >
           <Link
             href="/membership"
-            className="px-8 py-4 bg-gradient-to-r from-[#ff006e] to-[#00d9ff] text-white rounded-lg font-semibold hover:shadow-2xl hover:shadow-[#ff006e]/50 transition-all duration-300 flex items-center justify-center gap-2 group"
+            className="px-8 py-4 bg-linear-to-r from-[#ff006e] to-[#00d9ff] text-white rounded-lg font-semibold hover:shadow-2xl hover:shadow-[#ff006e]/50 transition-all duration-300 flex items-center justify-center gap-2 group"
           >
             Devenir membre
             <ArrowRight className="group-hover:translate-x-1 transition-transform" size={20} />
@@ -95,19 +101,19 @@ export default function Hero() {
           className="grid grid-cols-3 gap-4 md:gap-8 pt-8 border-t border-white/10"
         >
           <div>
-            <div className="text-3xl md:text-4xl font-bold text-transparent bg-clip-text bg-gradient-to-r from-[#ff006e] to-[#00d9ff]">
+            <div className="text-3xl md:text-4xl font-bold text-transparent bg-clip-text bg-linear-to-r from-[#ff006e] to-[#00d9ff]">
               10+
             </div>
             <p className="text-gray-400 text-sm md:text-base">Disciplines</p>
           </div>
           <div>
-            <div className="text-3xl md:text-4xl font-bold text-transparent bg-clip-text bg-gradient-to-r from-[#00d9ff] to-[#ffd60a]">
+            <div className="text-3xl md:text-4xl font-bold text-transparent bg-clip-text bg-linear-to-r from-[#00d9ff] to-[#ffd60a]">
               1000+
             </div>
             <p className="text-gray-400 text-sm md:text-base">Joueurs</p>
           </div>
           <div>
-            <div className="text-3xl md:text-4xl font-bold text-transparent bg-clip-text bg-gradient-to-r from-[#ffd60a] to-[#ff006e]">
+            <div className="text-3xl md:text-4xl font-bold text-transparent bg-clip-text bg-linear-to-r from-[#ffd60a] to-[#ff006e]">
               50+
             </div>
             <p className="text-gray-400 text-sm md:text-base">Clubs</p>

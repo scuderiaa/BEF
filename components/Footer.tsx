@@ -14,7 +14,7 @@ export default function Footer() {
               <div className="w-10 h-10 bg-gradient-to-r from-[#ff006e] to-[#00d9ff] rounded-lg flex items-center justify-center">
                 <span className="text-white font-bold">F</span>
               </div>
-              <span className="text-white font-bold text-lg">FESPOBU</span>
+              <span className="text-white font-bold text-lg">BEF</span>
             </div>
             <p className="text-gray-400 text-sm">
               Fédération des Sports Électroniques du Burundi
