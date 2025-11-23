@@ -1,6 +1,7 @@
 'use client';
 
 import { useState } from 'react';
+import { usePathname } from 'next/navigation';
 import Link from 'next/link';
 import { Menu, X } from 'lucide-react';
 import { motion } from 'framer-motion';
@@ -8,7 +9,7 @@ import logo from '../public/logo.png';
 import Image from 'next/image';
 export default function Navbar() {
   const [isOpen, setIsOpen] = useState(false);
-
+  const [active,setActive]=useState(false);
   const navItems = [
     { label: 'Accueil', href: '/' },
     { label: 'À propos de Nous', href: '/federation' },
@@ -17,9 +18,13 @@ export default function Navbar() {
     { label: 'Adhésion', href: '/membership' },
     { label: 'Contact', href: '/contact' },
   ];
-
+  const pathname = usePathname();
+  const isActive= (href:string)=>{
+    if(href=== '/') return pathname === '/';
+    return pathname.startsWith(href);
+  }
   return (
-    <nav className="fixed top-0 w-full z-50 bg-linear-to-b from-[#0f0f1e] via-[#0f0f1e] to-transparent">
+    <nav className="fixed top-0 w-full z-50 bg-linear-to-b from-[#0f0f1e] via-[#0f0f1e] to-transparent mt-3">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex justify-between items-center h-16">
           {/* Logo */}
@@ -36,10 +41,10 @@ export default function Navbar() {
               <Link
                 key={item.href}
                 href={item.href}
-                className="px-3 py-2 text-sm font-medium text-gray-300 hover:text-white transition-colors relative group"
+                className={`px-3 py-2 text-sm font-medium text-gray-300 hover:text-white transition-colors relative group ${isActive(item.href)?'text-white':'text-gray-300 hover:text-white'}`}
               >
                 {item.label}
-                <span className="absolute bottom-0 left-0 w-0 h-0.5 bg-linear-to-r from-[#ff006e] to-[#00d9ff] group-hover:w-full transition-all duration-300" />
+                <span className={`absolute bottom-0 left-0 w-0 h-0.5 bg-linear-to-r from-[#ff006e] to-[#00d9ff] group-hover:w-full transition-all duration-300  ${isActive(item.href) ? 'w-full' : 'w-0 group-hover:w-full'} `} />
               </Link>
             ))}
           </div>
