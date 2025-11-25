@@ -3,7 +3,7 @@
 import { useState } from 'react';
 import { usePathname } from 'next/navigation';
 import Link from 'next/link';
-import { Menu, X } from 'lucide-react';
+import { Menu, X, Home,Building2,Trophy,Mail } from 'lucide-react';
 import { motion } from 'framer-motion';
 import logo from '../public/logo.png';
 import Image from 'next/image';
@@ -11,12 +11,10 @@ export default function Navbar() {
   const [isOpen, setIsOpen] = useState(false);
   const [active,setActive]=useState(false);
   const navItems = [
-    { label: 'Accueil', href: '/' },
-    { label: 'À propos de Nous', href: '/federation' },
-    { label: 'Compétitions', href: '/competitions' },
-    // { label: 'Événements', href: '/events' },
-    // { label: 'Adhésion', href: '/membership' },
-    { label: 'Contact', href: '/contact' },
+    { label: 'Accueil', href: '/', icon:<Home/>},
+    { label: 'À propos de Nous', href: '/federation', icon: <Building2/>},
+    { label: 'Compétitions', href: '/competitions', icon: <Trophy/> },
+    { label: 'Contact', href: '/contact', icon: <Mail/> },
   ];
   const pathname = usePathname();
   const isActive= (href:string)=>{
@@ -25,38 +23,30 @@ export default function Navbar() {
   }
   return (
     <nav className="fixed top-0 w-full z-50 bg-linear-to-b from-[#0f0f1e] via-[#0f0f1e] to-transparent mt-3">
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="flex justify-between items-center h-16">
-          {/* Logo */}
-          <Link href="/" className="flex items-center space-x-1">
-            <div className="w-16 h-16  items-center justify-center">
-              <span className=""><Image src={logo} alt="BEF Logo" width={60} height={60} /></span>
-            </div>
-            <span className="hidden sm:inline text-white font-bold text-2xl">BEF</span>
-          </Link>
+      <div className="mx-auto px-4 sm:px-6 lg:px-8">
+        <div className="flex  items-center justify-center h-16">
 
           {/* Desktop Menu */}
-          <div className="hidden md:flex items-center space-x-1">
-            {navItems.map((item) => (
+          <div className="bg-linear-to-r from-white/5 via-white/10 to-white/5 border border-white/20 backdrop-blur-md flex justify-center items-center rounded-full mt-5 px-1 py-1 gap-1 shadow-lg shadow-white/10">
+            {navItems.map((item, index) =>(
               <Link
                 key={item.href}
                 href={item.href}
-                className={`px-3 py-2 text-md font-medium text-gray-300 hover:text-white transition-colors relative group ${isActive(item.href)?'text-white':'text-gray-300 hover:text-white'}`}
+                className="group relative"
               >
-                {item.label}
-                <span className={`absolute bottom-0 left-0 w-0 h-0.5 bg-linear-to-r from-[#ff006e] to-[#00d9ff] group-hover:w-full transition-all duration-300  ${isActive(item.href) ? 'w-full' : 'w-0 group-hover:w-full'} `} />
+               <div className={`border border-white/30 hover:from-white/30 hover:to-white/10 hover:border-white/50 hover:shadow-lg hover:shadow-orange-500/20 transition-all p-4 fill-transparent bg-linear-to-br from-amber-400 to-blue-400 bg-clip-text rounded-md flex justify-center items-center ${
+                  index === 0 ? 'rounded-l-full' : ''
+                } ${
+                  index === navItems.length - 1 ? 'rounded-r-full' : ''
+                }`} >
+                <span className="size-8 flex items-center justify-center">{item.icon}</span>
+               </div>
+               
+               <div className="absolute -bottom-10 left-1/2 transform -translate-x-1/2 bg-white/20 border border-white/30 backdrop-blur-md px-3 py-1 rounded-lg text-xs  whitespace-nowrap opacity-0 group-hover:opacity-100 transition-opacity duration-200 pointer-events-none">
+                 {item.label}
+               </div>
               </Link>
-            ))}
-          </div>
-
-          {/* CTA Button */}
-          <div className="hidden md:flex items-center space-x-4">
-            <Link
-              href="/membership"
-              className="px-6 py-2 bg-linear-to-r from-[#ff006e] to-[#00d9ff] text-white rounded-lg font-semibold hover:shadow-lg hover:shadow-[#ff006e]/50 transition-all duration-300"
-            >
-              Rejoindre
-            </Link>
+ ))}
           </div>
 
           {/* Mobile Menu Button */}
