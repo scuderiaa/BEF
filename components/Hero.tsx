@@ -5,7 +5,6 @@ import Link from 'next/link';
 import { ArrowRight, Gamepad2, Shield } from 'lucide-react';
 import TrueFocus from './animations/TrueFocus';
 import DecryptText from './animations/DecryptText';
-import ShinyText from './animations/ShinyText';
 export default function Hero() {
   const containerVariants = {
     hidden: { opacity: 0 },

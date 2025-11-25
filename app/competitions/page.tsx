@@ -3,20 +3,22 @@
 import Navbar from '@/components/Navbar';
 import Footer from '@/components/Footer';
 import { motion } from 'framer-motion';
+import CircularGallery from '@/components/animations/CircularGallery';
 import { Gamepad2, Users, Trophy } from 'lucide-react';
 
 export default function CompetitionsPage() {
+
   const disciplines = [
-    { name: 'EA FC / FIFA', icon: '⚽' },
-    { name: 'NBA 2K', icon: '🏀' },
-    { name: 'Gran Turismo', icon: '🏎️' },
-    { name: 'Free Fire', icon: '🔫' },
-    { name: 'PUBG Mobile', icon: '🎮' },
-    { name: 'Mobile Legends', icon: '⚔️' },
-    { name: 'Call of Duty Mobile', icon: '💣' },
-    { name: 'Tekken', icon: '👊' },
-    { name: 'Ludo King', icon: '🎲' },
-    { name: 'Sports Phygitaux', icon: '🚀' },
+    { image: '/eafc.jpg', text: 'EA FC / FIFA' },
+    { image: '/nba2k.png', text: 'NBA 2K' },
+    { image: '/grantourismo.jpg', text: 'Gran Turismo' },
+    { image: '/freefire.jpg', text: 'Free Fire' },
+    { image: '/pubg.png', text: 'PUBG Mobile' },
+    { image: '/mobilelegends.jpg', text: 'Mobile Legends' },
+     { image: '/codm.jpg', text: 'Call of Duty Mobile' },
+    { image: '/tekken.jpg', text: 'Tekken' },
+    { image: '/ludo.png', text: 'Ludo King' },
+    { image: '/phygital.jpg', text: 'Sports Phygitaux' },
   ];
 
   const competitionTypes = [
@@ -73,45 +75,14 @@ export default function CompetitionsPage() {
 
       {/* Disciplines */}
       <section className="py-20 px-4 sm:px-6 lg:px-8">
-        <div className="max-w-7xl mx-auto">
-          <motion.h2
-            initial={{ opacity: 0 }}
-            whileInView={{ opacity: 1 }}
-            transition={{ duration: 0.6 }}
-            viewport={{ once: true }}
-            className="text-4xl md:text-5xl font-bold text-center mb-4"
-          >
-            <span className="text-white">Disciplines </span>
-            <span className="text-transparent bg-clip-text bg-gradient-to-r from-[#ff006e] to-[#00d9ff]">
-              Officielles
-            </span>
-          </motion.h2>
-          <p className="text-center text-gray-400 mb-12">
-            10+ disciplines compétitives sur PC, console, mobile et sports phygitaux
-          </p>
+        <div style={{ height: '600px', position: 'relative' }}>
+        <CircularGallery items={disciplines} bend={2} textColor="#ffffff" borderRadius={0.05} scrollEase={0.02} scrollSpeed={2.2} />
+      </div>
 
-          <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-5 gap-4">
-            {disciplines.map((discipline, index) => (
-              <motion.div
-                key={index}
-                initial={{ opacity: 0, scale: 0.8 }}
-                whileInView={{ opacity: 1, scale: 1 }}
-                transition={{ duration: 0.5, delay: index * 0.05 }}
-                viewport={{ once: true }}
-                className="group bg-gradient-to-br from-white/10 to-white/5 border border-white/10 rounded-lg p-6 hover:border-white/20 transition-all duration-300 hover:shadow-xl hover:shadow-[#ff006e]/20 text-center"
-              >
-                <div className="text-4xl mb-3">{discipline.icon}</div>
-                <p className="text-white font-semibold text-sm group-hover:text-transparent group-hover:bg-clip-text group-hover:bg-gradient-to-r group-hover:from-[#ff006e] group-hover:to-[#00d9ff] transition-all duration-300">
-                  {discipline.name}
-                </p>
-              </motion.div>
-            ))}
-          </div>
-        </div>
       </section>
 
       {/* Competition Types */}
-      <section className="py-20 px-4 sm:px-6 lg:px-8 bg-gradient-to-b from-transparent via-white/5 to-transparent">
+      <section className="py-20 px-4 sm:px-6 lg:px-8 bg-linear-to-b from-transparent via-white/5 to-transparent">
         <div className="max-w-7xl mx-auto">
           <motion.h2
             initial={{ opacity: 0 }}
