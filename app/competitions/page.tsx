@@ -76,7 +76,7 @@ export default function CompetitionsPage() {
       {/* Disciplines */}
       <section className="py-20 px-4 sm:px-6 lg:px-8">
         <div style={{ height: '600px', position: 'relative' }}>
-        <CircularGallery items={disciplines} bend={2} textColor="#ffffff" borderRadius={0.05} scrollEase={0.02} scrollSpeed={2.2}/>
+        <CircularGallery items={disciplines} bend={2} textColor="#ffffff" borderRadius={0.05} scrollEase={0.02} scrollSpeed={2.2} />
       </div>
 
       </section>
