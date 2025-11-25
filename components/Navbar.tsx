@@ -14,8 +14,8 @@ export default function Navbar() {
     { label: 'Accueil', href: '/' },
     { label: 'À propos de Nous', href: '/federation' },
     { label: 'Compétitions', href: '/competitions' },
-    { label: 'Événements', href: '/events' },
-    { label: 'Adhésion', href: '/membership' },
+    // { label: 'Événements', href: '/events' },
+    // { label: 'Adhésion', href: '/membership' },
     { label: 'Contact', href: '/contact' },
   ];
   const pathname = usePathname();
@@ -28,11 +28,11 @@ export default function Navbar() {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex justify-between items-center h-16">
           {/* Logo */}
-          <Link href="/" className="flex items-center space-x-2">
-            <div className="w-10 h-10  items-center justify-center">
-              <span className=""><Image src={logo} alt="BEF Logo" width={40} height={40} /></span>
+          <Link href="/" className="flex items-center space-x-1">
+            <div className="w-16 h-16  items-center justify-center">
+              <span className=""><Image src={logo} alt="BEF Logo" width={60} height={60} /></span>
             </div>
-            <span className="hidden sm:inline text-white font-bold text-lg">BEF</span>
+            <span className="hidden sm:inline text-white font-bold text-2xl">BEF</span>
           </Link>
 
           {/* Desktop Menu */}
@@ -41,7 +41,7 @@ export default function Navbar() {
               <Link
                 key={item.href}
                 href={item.href}
-                className={`px-3 py-2 text-sm font-medium text-gray-300 hover:text-white transition-colors relative group ${isActive(item.href)?'text-white':'text-gray-300 hover:text-white'}`}
+                className={`px-3 py-2 text-md font-medium text-gray-300 hover:text-white transition-colors relative group ${isActive(item.href)?'text-white':'text-gray-300 hover:text-white'}`}
               >
                 {item.label}
                 <span className={`absolute bottom-0 left-0 w-0 h-0.5 bg-linear-to-r from-[#ff006e] to-[#00d9ff] group-hover:w-full transition-all duration-300  ${isActive(item.href) ? 'w-full' : 'w-0 group-hover:w-full'} `} />
