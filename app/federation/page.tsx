@@ -5,7 +5,7 @@ import Footer from '@/components/Footer';
 import { motion } from 'framer-motion';
 import { Download, Users, Target, Lightbulb, Heart } from 'lucide-react';
 import Link from 'next/link';
-
+import Spotlight from '../../components/animations/SpotlightCard'
 export default function FederationPage() {
   const values = [
     {
@@ -45,7 +45,7 @@ export default function FederationPage() {
   ];
 
   return (
-    <div className="w-full bg-[#0f0f1e]">
+    <div className="w-full bg-[#0f0f1e] tracking-wide">
       <Navbar />
 
       {/* Hero Section */}
@@ -83,8 +83,9 @@ export default function FederationPage() {
               whileInView={{ opacity: 1, x: 0 }}
               transition={{ duration: 0.6 }}
               viewport={{ once: true }}
-              className="bg-gradient-to-br from-white/10 to-white/5 border border-white/10 rounded-xl p-8"
+              className="h-full"
             >
+              <Spotlight className="h-full flex flex-col" spotlightColor="rgba(0, 229, 255, 0.2)">
               <Target className="w-12 h-12 text-[#ff006e] mb-4" />
               <h2 className="text-3xl font-bold text-white mb-4">Notre Mission</h2>
               <p className="text-gray-300 mb-4">
@@ -97,6 +98,7 @@ export default function FederationPage() {
                 <li>✓ Promouvoir l'éthique et le fair-play</li>
                 <li>✓ Encourager l'innovation numérique</li>
               </ul>
+            </Spotlight>
             </motion.div>
 
             {/* Vision */}
@@ -105,13 +107,15 @@ export default function FederationPage() {
               whileInView={{ opacity: 1, x: 0 }}
               transition={{ duration: 0.6 }}
               viewport={{ once: true }}
-              className="bg-gradient-to-br from-white/10 to-white/5 border border-white/10 rounded-xl p-8"
+              className="h-full"
             >
+              <Spotlight className="h-full flex flex-col" spotlightColor="rgba(0, 229, 255, 0.2)">
               <Lightbulb className="w-12 h-12 text-[#00d9ff] mb-4" />
               <h2 className="text-3xl font-bold text-white mb-4">Notre Vision</h2>
               <p className="text-gray-300">
                 Construire un mouvement national solide, inclusif, éthique et durable, capable d'offrir à la jeunesse burundaise des opportunités d'expression, de progression et d'excellence.
               </p>
+              </Spotlight>
             </motion.div>
           </div>
         </div>

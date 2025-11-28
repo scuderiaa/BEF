@@ -1,3 +1,5 @@
+"use client";
+
 import { useEffect, useRef, useState } from 'react';
 import { motion } from 'framer-motion';
 
@@ -35,6 +37,9 @@ const TrueFocus: React.FC<TrueFocusProps> = ({
   const containerRef = useRef<HTMLDivElement | null>(null);
   const wordRefs = useRef<(HTMLSpanElement | null)[]>([]);
   const [focusRect, setFocusRect] = useState<FocusRect>({ x: 0, y: 0, width: 0, height: 0 });
+
+  // Color map for the first three words: Red, Green, White
+  const colorMap = ['#ff0000', '#00c853', '#ffffff'];
 
   useEffect(() => {
     if (!manualMode) {
@@ -77,10 +82,34 @@ const TrueFocus: React.FC<TrueFocusProps> = ({
     }
   };
 
+  const handleFocus = (index: number) => {
+    // remember previous index so we can restore on blur
+    setLastActiveIndex(currentIndex);
+    setCurrentIndex(index);
+  };
+
+  const handleBlur = () => {
+    if (lastActiveIndex !== null && lastActiveIndex !== undefined) {
+      setCurrentIndex(lastActiveIndex);
+    }
+  };
+
   return (
     <div className="relative flex gap-4 justify-center items-center flex-wrap" ref={containerRef}>
       {words.map((word, index) => {
         const isActive = index === currentIndex;
+        const spanStyle: React.CSSProperties = {
+          filter: manualMode
+            ? isActive
+              ? `blur(0px)`
+              : `blur(${blurAmount}px)`
+            : isActive
+              ? `blur(0px)`
+              : `blur(${blurAmount}px)`,
+          transition: `filter ${animationDuration}s ease`,
+          color: isActive ? (colorMap[index] ?? undefined) : undefined
+        };
+
         return (
           <span
             key={index}
@@ -88,20 +117,14 @@ const TrueFocus: React.FC<TrueFocusProps> = ({
               wordRefs.current[index] = el;
             }}
             className="relative text-[3rem] font-black cursor-pointer"
-            style={
-              {
-                filter: manualMode
-                  ? isActive
-                    ? `blur(0px)`
-                    : `blur(${blurAmount}px)`
-                  : isActive
-                    ? `blur(0px)`
-                    : `blur(${blurAmount}px)`,
-                transition: `filter ${animationDuration}s ease`
-              } as React.CSSProperties
-            }
+            style={spanStyle}
             onMouseEnter={() => handleMouseEnter(index)}
             onMouseLeave={handleMouseLeave}
+            onFocus={() => handleFocus(index)}
+            onBlur={handleBlur}
+            tabIndex={0}
+            role="button"
+            aria-label={`Focus ${word}`}
           >
             {word}
           </span>

@@ -7,7 +7,7 @@ import PartnersSection from "@/components/PartnersSection";
 import ScrollReveal from "@/components/animations/ScrollReveal";
 export default function Home() {
   return (
-    <div className="w-full bg-[#0f0f1e] font-orbitron">
+    <div className="w-full bg-[#0f0f1e] tracking-wide text-white">
       <Navbar />
       <Hero />
       <NewsSection />

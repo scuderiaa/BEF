@@ -45,7 +45,7 @@ export default function CompetitionsPage() {
   ];
 
   return (
-    <div className="w-full bg-[#0f0f1e]">
+    <div className="w-full bg-[#0f0f1e] tracking-wide">
       <Navbar />
 
       {/* Hero Section */}

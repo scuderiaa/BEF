@@ -54,12 +54,12 @@ export default function Hero() {
           variants={itemVariants}
           className="text-5xl md:text-5xl font-bold mb-6 leading-tight"
         >
-          <span className='font-press-start text-red-400 bg-clip-text bg-linear-to-r from-[#ff006e] to-[#00d9ff]'>
+          <span className='font-press-start text-gray-400 bg-clip-text bg-linear-to-r from-[#ff006e] to-[#00d9ff]'>
         <TrueFocus  
       sentence="Burundi Esports Federation"
       manualMode={false}
       blurAmount={4}
-      borderColor="green"
+      borderColor="red"
       animationDuration={0.5}
       pauseBetweenAnimations={1}
 />
