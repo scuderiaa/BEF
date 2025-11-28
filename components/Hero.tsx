@@ -54,12 +54,12 @@ export default function Hero() {
           variants={itemVariants}
           className="text-5xl md:text-5xl font-bold mb-6 leading-tight"
         >
-          <span className='font-press-start text-red-400 bg-clip-text bg-linear-to-r from-[#ff006e] to-[#00d9ff]'>
+          <span className='font-press-start text-gray-400 bg-clip-text bg-linear-to-r from-[#ff006e] to-[#00d9ff]'>
         <TrueFocus  
       sentence="Burundi Esports Federation"
       manualMode={false}
       blurAmount={4}
-      borderColor="green"
+      borderColor="red"
       animationDuration={0.5}
       pauseBetweenAnimations={1}
 />
@@ -86,26 +86,26 @@ export default function Hero() {
           variants={itemVariants}
           className="flex flex-col sm:flex-row gap-4 justify-center mb-12"
         >
-          <Link
+          {/* <Link
             href="/membership"
             className="px-8 py-4 bg-linear-to-r from-[#ff006e] to-[#00d9ff] text-white rounded-lg font-semibold hover:shadow-2xl hover:shadow-[#ff006e]/50 transition-all duration-300 flex items-center justify-center gap-2 group"
           >
             
             Devenir membre
             <ArrowRight className="group-hover:translate-x-1 transition-transform" size={20} />
-          </Link>
-          <Link
+          </Link> */}
+          {/* <Link
             href="/events"
             className="px-8 py-4 bg-white/10 backdrop-blur-md border border-white/20 text-white rounded-lg font-semibold hover:bg-white/20 transition-all duration-300 flex items-center justify-center gap-2"
           >
           
             S'inscrire à un événement
             <ArrowRight size={20} />
-          </Link>
+          </Link> */}
         </motion.div>
 
         {/* Stats */}
-        <motion.div
+        {/* <motion.div
           variants={itemVariants}
           className="grid grid-cols-3 gap-4 md:gap-8 pt-8 border-t border-white/10"
         >
@@ -127,7 +127,7 @@ export default function Hero() {
             </div>
             <p className="text-gray-400 text-sm md:text-base">Clubs</p>
           </div>
-        </motion.div>
+        </motion.div> */}
       </motion.div>
 
       {/* Scroll Indicator */}
