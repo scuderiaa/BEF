@@ -32,7 +32,7 @@ export default function Navbar() {
                   <motion.button
                     whileHover={{ scale: 1.03 }}
                     whileTap={{ scale: 0.98 }}
-                    className={`relative flex items-center gap-3 px-5 py-2 text-sm font-semibold transition-all ${active ? ' text-white shadow-lg' : 'text-white/85 hover:bg-white/5'} rounded-full whitespace-nowrap`} 
+                    className={`relative flex items-center gap-3 px-5 py-2 text-sm font-semibold transition-all ${active ? ' text-white shadow-lg' : 'text-white/85 '} rounded-full whitespace-nowrap`} 
                   >
                     <span className="opacity-95 text-xl">{item.icon}</span>
                     <span className="hidden lg:inline-block whitespace-nowrap relative">
@@ -42,7 +42,7 @@ export default function Navbar() {
                           active
                             ? 'scale-x-100 bg-linear-to-r bg-white'
 
-                            : 'scale-x-0 group-hover:scale-x-100 bg-white/30'
+                            : 'scale-x-0 group-hover:scale-x-100 bg-white'
                         }`} />
                     </span>
                   </motion.button>

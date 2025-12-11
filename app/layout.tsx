@@ -13,11 +13,11 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "BEF- Burundi Esports Federation",
+  title: "FEB-Fédération d'Esports Burundaise",
   description: "Unir, encadrer et élever les talents du gaming burundais. Découvrez les compétitions, événements et opportunités de l'esport au Burundi.",
   keywords: "esports, burundi, gaming, fédération, compétitions, e-sports",
   openGraph: {
-    title: "BEF- Burundi Esports Federationx",
+    title: "FEB-Fédération d'Esports Burundaise",
     description: "Unir, encadrer et élever les talents du gaming burundais",
     type: "website",
   },

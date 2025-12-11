@@ -5,6 +5,7 @@ import Footer from '@/components/Footer';
 import { motion } from 'framer-motion';
 import CircularGallery from '@/components/animations/CircularGallery';
 import { Gamepad2, Users, Trophy } from 'lucide-react';
+import BounceCards from '@/components/animations/BounceCards';
 
 export default function CompetitionsPage() {
 
@@ -20,7 +21,20 @@ export default function CompetitionsPage() {
     { image: '/ludo.png', text: 'Ludo King' },
     { image: '/phygital.jpg', text: 'Sports Phygitaux' },
   ];
-
+const images = [
+  '/img/1.jpg',
+  '/img/2.jpg',
+  '/img/3.jpg',
+  '/img/4.jpg',
+  '/img/5.jpg',
+];
+const transformStyles = [
+  "rotate(5deg) translate(-150px)",
+  "rotate(0deg) translate(-70px)",
+  "rotate(-5deg)",
+  "rotate(5deg) translate(70px)",
+  "rotate(-5deg) translate(150px)"
+];
   const competitionTypes = [
     {
       title: 'Championnats Nationaux',
@@ -123,6 +137,31 @@ export default function CompetitionsPage() {
           </div>
         </div>
       </section>
+      <div className="flex flex-col justify-center items-center">
+        <motion.h2
+            initial={{ opacity: 0 }}
+            whileInView={{ opacity: 1 }}
+            transition={{ duration: 0.6 }}
+            viewport={{ once: true }}
+            className="text-4xl md:text-5xl font-bold text-center mb-4"
+          >
+            <span className="text-white">Nos Récentes </span>
+            <span className="text-transparent bg-clip-text bg-gradient-to-r from-[#ff006e] to-[#00d9ff]">
+              Activités
+            </span>
+          </motion.h2>
+        <BounceCards
+          className="custom-bounceCards"
+          images={images}
+          containerWidth={500}
+          containerHeight={250}
+          animationDelay={2}
+          animationStagger={0.08}
+          easeType="elastic.out(1, 0.5)"
+          transformStyles={transformStyles}
+          enableHover={true}
+        />
+      </div>
 
       {/* E-Ntamba Selection */}
       <section className="py-20 px-4 sm:px-6 lg:px-8">
