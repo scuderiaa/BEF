@@ -21,8 +21,8 @@ export default function Navbar() {
   }
   return (
     <nav className="fixed left-1/2 top-6 transform -translate-x-1/2 z-50">
+        <div className="flex items-center gap-3 w-full">
       <GlassSurface width={760} height={72} borderRadius={9999} className="px-3 py-2">
-        <div className="flex items-center gap-3">
           {/* Desktop nav */}
           <div className="hidden md:flex items-center gap-2">
             {navItems.map((item, index) => {
@@ -32,7 +32,7 @@ export default function Navbar() {
                   <motion.button
                     whileHover={{ scale: 1.03 }}
                     whileTap={{ scale: 0.98 }}
-                    className={`relative flex items-center gap-3 px-5 py-2 text-sm font-semibold transition-all ${active ? ' text-white shadow-lg' : 'text-white/85 hover:bg-white/5'} rounded-full whitespace-nowrap`} 
+                    className={`relative flex items-center gap-3 px-5 py-2 text-sm font-semibold transition-all ${active ? ' text-white shadow-lg' : 'text-white/85 '} rounded-full whitespace-nowrap`} 
                   >
                     <span className="opacity-95 text-xl">{item.icon}</span>
                     <span className="hidden lg:inline-block whitespace-nowrap relative">
@@ -42,7 +42,7 @@ export default function Navbar() {
                           active
                             ? 'scale-x-100 bg-linear-to-r bg-white'
 
-                            : 'scale-x-0 group-hover:scale-x-100 bg-white/30'
+                            : 'scale-x-0 group-hover:scale-x-100 bg-white'
                         }`} />
                     </span>
                   </motion.button>
@@ -51,15 +51,18 @@ export default function Navbar() {
             })}
           </div>
 
-
           {/* Mobile toggle */}
           <div className="md:hidden ml-2">
             <button onClick={() => setIsOpen(!isOpen)} className="text-white p-2">
               {isOpen ? <X size={20} /> : <Menu size={20} />}
             </button>
           </div>
-        </div>
       </GlassSurface>
+      <GlassSurface width={200} height={72} borderRadius={9999} className="px-3 py-2 ">
+       <Link href='/inscription'className=''>S'inscrire</Link>
+        </GlassSurface>
+        </div>
+      
 
       {/* Mobile menu panel */}
       {isOpen && (

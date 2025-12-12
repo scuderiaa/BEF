@@ -27,7 +27,7 @@ export default function Hero() {
   };
 
   return (
-    <section className="relative min-h-screen flex items-center justify-center overflow-hidden pt-16">
+    <section className="relative min-h-screen flex items-center justify-center overflow-hidden pt-4">
       {/* Animated Background */}
       <div className="absolute inset-0 z-0">
         <div className="absolute top-20 left-10 w-72 h-72 bg-[#ff006e] rounded-full mix-blend-multiply filter blur-3xl opacity-20 animate-blob" />
@@ -40,12 +40,12 @@ export default function Hero() {
         variants={containerVariants}
         initial="hidden"
         animate="visible"
-        className="relative z-10 max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center"
+        className="relative z-10 max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 text-center"
       >
         {/* Badge */}
         <motion.div variants={itemVariants} className="mb-6 flex items-center justify-center ">
           <span className="inline-block px-4 py-2 bg-white/10 backdrop-blur-md border border-white/20 rounded-full text-sm font-semibold text-transparent bg-clip-text bg-linear-to-r from-[#ff006e] to-[#00d9ff] ">
-            <Gamepad2 className="inline-block mr-2 text-red-300"/> Bienvenue à BEF
+            <Gamepad2 className="inline-block mr-2 text-red-300"/> Bienvenue à FEB
           </span>
         </motion.div>
 
@@ -56,7 +56,7 @@ export default function Hero() {
         >
           <span className='font-press-start text-gray-400 bg-clip-text bg-linear-to-r from-[#ff006e] to-[#00d9ff]'>
         <TrueFocus  
-      sentence="Burundi Esports Federation"
+      sentence="Fédération d'Esports Burundaise"
       manualMode={false}
       blurAmount={4}
       borderColor="red"
@@ -69,17 +69,9 @@ export default function Hero() {
 
         <motion.div
           variants={itemVariants}
-          className="text-xl md:text-2xl mb-8 max-w-2xl mx-auto text-gray-300"
+          className="text-xl md:text-3xl max-w-2xl tracking-wider  mx-auto text-gray-300"
         >
-          <DecryptText
-            text="Unir, encadrer et élever les talents du gaming burundais. Découvrez les opportunités locales, régionales et internationales."
-            animateOn="view"
-            revealDirection="center"
-            sequential={true}
-            speed={10}
-            className="text-gray-300"
-            encryptedClassName="text-gray-500"
-          />
+          <p className='font-bold'>Unir, encadrer et élever les talents du gaming burundais. Découvrez les opportunités locales, régionales et internationales.</p>
         
         </motion.div>
         <motion.div

@@ -12,11 +12,11 @@ export default function Footer() {
           {/* Brand */}
           <div className=''>
             <div className="flex items-center space-x-1 mb-4">
-                <span className=""><Image src="/logo.png" alt="BEF Logo" width={60} height={60} /></span>
-              <span className="text-white font-bold text-lg">BEF</span>
+                <span className=""><Image src="/logo.png" alt="FEB Logo" width={60} height={60} /></span>
+              <span className="text-white font-bold text-lg">FEB</span>
             </div>
             <p className="text-gray-400 text-sm">
-            Burundi Esports Federation
+            Fédération d'Esports Burundaise
             </p>
           </div>
 
@@ -102,7 +102,7 @@ export default function Footer() {
         <div className="border-t border-white/10 pt-8">
           <div className="flex flex-col md:flex-row justify-between items-center">
             <p className="text-gray-400 text-sm">
-              © 2025 BEF – Burundi Esports Federation. Tous droits réservés.
+              © 2025 FEB- Fédération d'Esports Burundaise. Tous droits réservés.
             </p>
             <div className="flex space-x-6 mt-4 md:mt-0">
               <Link href="#" className="text-gray-400 hover:text-white transition-colors text-sm">
