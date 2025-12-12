@@ -114,9 +114,9 @@ export default function InscriptionPage() {
         </div>
 
         <div className="mt-6 grid grid-cols-1 gap-4">
+          {/* Affiliation request */}
           <div>
             <label className="block text-sm text-white mb-1">Demande d'affiliation (PDF)</label>
-            {/* hidden file input for affiliation */}
             <input
               id="affiliation-file"
               accept="application/pdf"
@@ -124,136 +124,77 @@ export default function InscriptionPage() {
               type="file"
               className="hidden"
             />
-
-            {/* visible button that opens file dialog */}
             <label
               htmlFor="affiliation-file"
               className="inline-flex items-center px-3 py-2 bg-linear-to-r from-[#ff006e] to-[#00d9ff] text-white rounded cursor-pointer text-sm"
             >
               Choisir un fichier
             </label>
-
-            {/* show selected filename */}
-            <span className="ml-3 text-sm text-white">
-              {affiliationFile ? affiliationFile.name : "Aucun fichier sélectionné"}
-            </span>
-
-            {/* Statutes */}
-            <div className="mt-3">
-              <input
-                id="statutes-file"
-                accept="application/pdf"
-                onChange={e => setStatutesFile(e.target.files?.[0] ?? null)}
-                type="file"
-                className="hidden"
-              />
-              <label
-                htmlFor="statutes-file"
-                className="inline-flex items-center px-3 py-2 bg-linear-to-r from-[#ff006e] to-[#00d9ff] text-white rounded cursor-pointer text-sm"
-              >
-                Choisir un fichier
-              </label>
-              <span className="ml-3 text-sm text-white">
-                {statutesFile ? statutesFile.name : "Aucun fichier sélectionné"}
-              </span>
-            </div>
-
-            {/* Members list */}
-            <div className="mt-3">
-              <input
-                id="members-file"
-                accept="application/pdf"
-                onChange={e => setMembersFile(e.target.files?.[0] ?? null)}
-                type="file"
-                className="hidden"
-              />
-              <label
-                htmlFor="members-file"
-                className="inline-flex items-center px-3 py-2 bg-linear-to-r from-[#ff006e] to-[#00d9ff] text-white rounded cursor-pointer text-sm"
-              >
-                Choisir un fichier
-              </label>
-              <span className="ml-3 text-sm text-white">
-                {membersFile ? membersFile.name : "Aucun fichier sélectionné"}
-              </span>
-            </div>
-
-            {/* Engagement */}
-            <div className="mt-3">
-              <input
-                id="engagement-file"
-                accept="application/pdf"
-                onChange={e => setEngagementFile(e.target.files?.[0] ?? null)}
-                type="file"
-                className="hidden"
-              />
-              <label
-                htmlFor="engagement-file"
-                className="inline-flex items-center px-3 py-2 bg-linear-to-r from-[#ff006e] to-[#00d9ff] text-white rounded cursor-pointer text-sm"
-              >
-                Choisir un fichier
-              </label>
-              <span className="ml-3 text-sm text-white">
-                {engagementFile ? engagementFile.name : "Aucun fichier sélectionné"}
-              </span>
-            </div>
-
-            {/* Payment proof */}
-            <div className="mt-3">
-              <input
-                id="payment-file"
-                accept="application/pdf"
-                onChange={e => setPaymentFile(e.target.files?.[0] ?? null)}
-                type="file"
-                className="hidden"
-              />
-              <label
-                htmlFor="payment-file"
-                className="inline-flex items-center px-3 py-2 bg-linear-to-r from-[#ff006e] to-[#00d9ff] text-white rounded cursor-pointer text-sm"
-              >
-                Choisir un fichier
-              </label>
-              <span className="ml-3 text-sm text-white">
-                {paymentFile ? paymentFile.name : "Aucun fichier sélectionné"}
-              </span>
-            </div></div>
-            {/* hidden file input */}
-            <input
-              id="affiliation-file"
-              accept="application/pdf"
-              onChange={e => setAffiliationFile(e.target.files?.[0] ?? null)}
-              type="file"
-              className="hidden"
-            />
-
-            {/* visible button that opens file dialog */}
-            <label
-              htmlFor="affiliation-file"
-              className="inline-flex items-center px-3 py-2 bg-linear-to-r from-[#ff006e] to-[#00d9ff] text-white rounded cursor-pointer text-sm"
-            >
-              Choisir un fichier
-            </label>
-
-            {/* show selected filename */}
-            <span className="ml-3 text-sm text-white">
-              {affiliationFile ? affiliationFile.name : "Aucun fichier sélectionné"}
-            </span>
+            <span className="ml-3 text-sm text-white">{affiliationFile ? affiliationFile.name : 'Aucun fichier sélectionné'}</span>
           </div>
+
+          {/* Statutes */}
           <div>
             <label className="block text-sm text-white mb-1">Exemplaire des statuts (PDF)</label>
-            <input accept="application/pdf" onChange={e=>setStatutesFile(e.target.files?.[0] ?? null)} type="file" className="w-full text-sm text-white hover:cursor-pointer" />
+            <input
+              id="statutes-file"
+              accept="application/pdf"
+              onChange={e => setStatutesFile(e.target.files?.[0] ?? null)}
+              type="file"
+              className="hidden"
+            />
+            <label htmlFor="statutes-file" className="inline-flex items-center px-3 py-2 bg-linear-to-r from-[#ff006e] to-[#00d9ff] text-white rounded cursor-pointer text-sm">
+              Choisir un fichier
+            </label>
+            <span className="ml-3 text-sm text-white">{statutesFile ? statutesFile.name : 'Aucun fichier sélectionné'}</span>
           </div>
+
+          {/* Members list */}
           <div>
             <label className="block text-sm text-white mb-1">Liste des membres de l'organe (PDF)</label>
-            <input accept="application/pdf" onChange={e=>setMembersFile(e.target.files?.[0] ?? null)} type="file" className="w-full text-sm text-white hover:cursor-pointer " />
+            <input
+              id="members-file"
+              accept="application/pdf"
+              onChange={e => setMembersFile(e.target.files?.[0] ?? null)}
+              type="file"
+              className="hidden"
+            />
+            <label htmlFor="members-file" className="inline-flex items-center px-3 py-2 bg-linear-to-r from-[#ff006e] to-[#00d9ff] text-white rounded cursor-pointer text-sm">
+              Choisir un fichier
+            </label>
+            <span className="ml-3 text-sm text-white">{membersFile ? membersFile.name : 'Aucun fichier sélectionné'}</span>
           </div>
+
+          {/* Engagement */}
           <div>
             <label className="block text-sm text-white mb-1">Engagement écrit (PDF)</label>
-            <input accept="application/pdf" onChange={e=>setEngagementFile(e.target.files?.[0] ?? null)} type="file" className="w-full text-sm text-white hover:cursor-pointer" />
+            <input
+              id="engagement-file"
+              accept="application/pdf"
+              onChange={e => setEngagementFile(e.target.files?.[0] ?? null)}
+              type="file"
+              className="hidden"
+            />
+            <label htmlFor="engagement-file" className="inline-flex items-center px-3 py-2 bg-linear-to-r from-[#ff006e] to-[#00d9ff] text-white rounded cursor-pointer text-sm">
+              Choisir un fichier
+            </label>
+            <span className="ml-3 text-sm text-white">{engagementFile ? engagementFile.name : 'Aucun fichier sélectionné'}</span>
           </div>
+
+          {/* Payment proof */}
           <div>
             <label className="block text-sm text-white mb-1">Preuve de paiement (PDF)</label>
-            <input accept="application/pdf" onChange={e=>setPaymentFile(e.target.files?.[0] ?? null)} type="file" className="w-full text-sm text-white hover:cursor-pointer" />
+            <input
+              id="payment-file"
+              accept="application/pdf"
+              onChange={e => setPaymentFile(e.target.files?.[0] ?? null)}
+              type="file"
+              className="hidden"
+            />
+            <label htmlFor="payment-file" className="inline-flex items-center px-3 py-2 bg-linear-to-r from-[#ff006e] to-[#00d9ff] text-white rounded cursor-pointer text-sm">
+              Choisir un fichier
+            </label>
+            <span className="ml-3 text-sm text-white">{paymentFile ? paymentFile.name : 'Aucun fichier sélectionné'}</span>
           </div>
         </div>
 
