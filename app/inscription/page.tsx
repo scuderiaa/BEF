@@ -131,7 +131,7 @@ export default function InscriptionPage() {
             />
             <label
               htmlFor="affiliation-file"
-              className="inline-flex items-center px-3 py-2 bg-linear-to-r from-[#ec8a3a] to-[#00d9ff] text-white rounded cursor-pointer text-sm"
+              className="inline-flex items-center px-3 py-2 bg-linear-to-r from-[#652bd1] to-[#0426bd] text-white rounded-full cursor-pointer text-sm"
             >
               Choisir un fichier
             </label>
@@ -148,7 +148,7 @@ export default function InscriptionPage() {
               type="file"
               className="hidden"
             />
-            <label htmlFor="statutes-file" className="inline-flex items-center px-3 py-2 bg-linear-to-r from-[#ec8a3a] to-[#00d9ff] text-white rounded cursor-pointer text-sm">
+            <label htmlFor="statutes-file" className="inline-flex items-center px-3 py-2 bg-linear-to-r from-[#652bd1] to-[#0426bd] text-white rounded-full cursor-pointer text-sm">
               Choisir un fichier
             </label>
             <span className="ml-3 text-sm text-white">{statutesFile ? statutesFile.name : 'Aucun fichier sélectionné'}</span>
@@ -164,7 +164,7 @@ export default function InscriptionPage() {
               type="file"
               className="hidden"
             />
-            <label htmlFor="members-file" className="inline-flex items-center px-3 py-2 bg-linear-to-r from-[#ec8a3a] to-[#00d9ff] text-white rounded cursor-pointer text-sm">
+            <label htmlFor="members-file" className="inline-flex items-center px-3 py-2 bg-linear-to-r from-[#652bd1] to-[#0426bd] text-white rounded-full cursor-pointer text-sm">
               Choisir un fichier
             </label>
             <span className="ml-3 text-sm text-white">{membersFile ? membersFile.name : 'Aucun fichier sélectionné'}</span>
@@ -180,7 +180,7 @@ export default function InscriptionPage() {
               type="file"
               className="hidden"
             />
-            <label htmlFor="engagement-file" className="inline-flex items-center px-3 py-2 bg-linear-to-r from-[#ec8a3a] to-[#00d9ff] text-white rounded cursor-pointer text-sm">
+            <label htmlFor="engagement-file" className="inline-flex items-center px-3 py-2 bg-linear-to-r from-[#652bd1] to-[#0426bd] text-white rounded-full cursor-pointer text-sm">
               Choisir un fichier
             </label>
             <span className="ml-3 text-sm text-white">{engagementFile ? engagementFile.name : 'Aucun fichier sélectionné'}</span>
@@ -196,7 +196,7 @@ export default function InscriptionPage() {
               type="file"
               className="hidden"
             />
-            <label htmlFor="payment-file" className="inline-flex items-center px-3 py-2 bg-linear-to-r from-[#ec8a3a] to-[#00d9ff] text-white rounded cursor-pointer text-sm">
+            <label htmlFor="payment-file" className="inline-flex items-center px-3 py-2 bg-linear-to-r from-[#652bd1] to-[#0426bd] text-white rounded-full cursor-pointer text-sm">
               Choisir un fichier
             </label>
             <span className="ml-3 text-sm text-white">{paymentFile ? paymentFile.name : 'Aucun fichier sélectionné'}</span>
@@ -204,7 +204,7 @@ export default function InscriptionPage() {
         </div>
 
         <div className="mt-6 flex items-center gap-4">
-          <button disabled={loading} type="submit" className="w-full px-4 py-4 bg-linear-to-r from-[#ec8a3a] to-[#00d9ff] text-white rounded-full font-semibold disabled:opacity-60">
+          <button disabled={loading} type="submit" className="w-full px-4 py-4 bg-linear-to-r from-[#652bd1] to-[#0426bd] text-white rounded-full font-semibold disabled:opacity-60">
             {loading ? 'Envoi...' : 'Envoyer l\'inscription'}
           </button>
           {message && <div className="text-sm text-white">{message}</div>}

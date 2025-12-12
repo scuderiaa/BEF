@@ -60,7 +60,7 @@ export default function NewsSection() {
         >
           <h2 className="text-4xl md:text-5xl font-bold mb-4">
             <span className="text-white">À la </span>
-            <span className="text-transparent bg-clip-text bg-gradient-to-r from-[#ff006e] to-[#00d9ff]">
+            <span className="text-transparent bg-clip-text bg-gradient-to-r from-[#652bd1] to-[#0426bd]">
               Une
             </span>
           </h2>
@@ -82,18 +82,18 @@ export default function NewsSection() {
               className="group relative overflow-hidden rounded-xl bg-gradient-to-br from-white/10 to-white/5 border border-white/10 hover:border-white/20 p-6 transition-all duration-300 hover:shadow-xl hover:shadow-[#ff006e]/20"
             >
               {/* Background Gradient */}
-              <div className="absolute inset-0 bg-gradient-to-br from-[#ff006e]/10 to-[#00d9ff]/10 opacity-0 group-hover:opacity-100 transition-opacity duration-300" />
+              <div className="absolute inset-0 from-[#00d9ff]/10 to-[#0426bd]/10 opacity-0 group-hover:opacity-100 transition-opacity duration-300" />
 
               {/* Content */}
               <div className="relative z-10">
                 <div className="flex items-center justify-between mb-4">
-                  <span className="text-xs font-semibold px-3 py-1 bg-[#ff006e]/20 text-[#ff006e] rounded-full">
+                  <span className="text-xs font-semibold px-3 py-1 bg-gradient-to-br from-[#652bd1] to-[#0426bd] rounded-full">
                     {item.category}
                   </span>
                   <span className="text-xs text-gray-500">{item.date}</span>
                 </div>
 
-                <h3 className="text-xl font-bold text-white mb-3 group-hover:text-transparent group-hover:bg-clip-text group-hover:bg-gradient-to-r group-hover:from-[#ff006e] group-hover:to-[#00d9ff] transition-all duration-300">
+                <h3 className="text-xl font-bold text-white mb-3 group-hover:text-transparent group-hover:bg-clip-text group-hover:bg-gradient-to-r group-hover:from-[#00d9ff] to-[#0426bd]  transition-all duration-300">
                   {item.title}
                 </h3>
 
@@ -121,7 +121,7 @@ export default function NewsSection() {
         >
           <Link
             href="/news"
-            className="inline-flex items-center gap-2 px-6 py-3 bg-white/10 backdrop-blur-md border border-white/20 text-white rounded-lg font-semibold hover:bg-white/20 transition-all duration-300"
+            className="inline-flex items-center gap-2 px-6 py-3 bg-gradient-to-r from-[#652bd1] to-[#0426bd] backdrop-blur-md border border-white/20 text-white rounded-xl font-semibold hover:bg-white/20 transition-all duration-300"
           >
             Voir toutes les actualités
             <ArrowRight size={20} />
