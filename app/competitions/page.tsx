@@ -64,9 +64,9 @@ const transformStyles = [
 
       {/* Hero Section */}
       <section className="relative min-h-screen flex items-center justify-center pt-20 overflow-hidden">
-        <div className="absolute inset-0 z-0">
-          <div className="absolute top-20 left-10 w-72 h-72 bg-[#ff006e] rounded-full mix-blend-multiply filter blur-3xl opacity-20 animate-blob" />
-          <div className="absolute top-40 right-10 w-72 h-72 bg-[#00d9ff] rounded-full mix-blend-multiply filter blur-3xl opacity-20 animate-blob animation-delay-2000" />
+         <div className="absolute inset-0 z-0">
+          <div className="absolute top-20 left-10 w-72 h-72 bg-[#5706ec] rounded-full mix-blend-multiply filter blur-3xl opacity-20 animate-blob" />
+          <div className="absolute top-40 right-10 w-72 h-72 bg-[#8b9add] rounded-full mix-blend-multiply filter blur-3xl opacity-20 animate-blob animation-delay-2000" />
         </div>
 
         <motion.div
@@ -126,8 +126,8 @@ const transformStyles = [
                   viewport={{ once: true }}
                   className="group bg-gradient-to-br from-white/10 to-white/5 border border-white/10 rounded-xl p-8 hover:border-white/20 transition-all duration-300 hover:shadow-xl hover:shadow-[#ff006e]/20"
                 >
-                  <Icon className="w-12 h-12 text-[#ff006e] mb-4 group-hover:text-[#00d9ff] transition-colors" />
-                  <h3 className="text-2xl font-bold text-white mb-3 group-hover:text-transparent group-hover:bg-clip-text group-hover:bg-gradient-to-r group-hover:from-[#ff006e] group-hover:to-[#00d9ff] transition-all duration-300">
+                  <Icon className="w-12 h-12 text-[#00d9ff] mb-4 group-hover:text-[#00d9ff] transition-colors" />
+                  <h3 className="text-2xl font-bold text-white mb-3   group-hover:from-[#00d9ff] to-[#0426bd] transition-all duration-300">
                     {comp.title}
                   </h3>
                   <p className="text-gray-400">{comp.description}</p>
@@ -164,7 +164,7 @@ const transformStyles = [
       </div>
 
       {/* E-Ntamba Selection */}
-      <section className="py-20 px-4 sm:px-6 lg:px-8">
+      {/* <section className="py-20 px-4 sm:px-6 lg:px-8">
         <div className="max-w-4xl mx-auto">
           <motion.div
             initial={{ opacity: 0, y: 20 }}
@@ -192,7 +192,7 @@ const transformStyles = [
             </div>
           </motion.div>
         </div>
-      </section>
+      </section> */}
 
       <Footer />
     </div>
