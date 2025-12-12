@@ -72,7 +72,7 @@ export default function EventsSection() {
         >
           <h2 className="text-4xl md:text-5xl font-bold mb-4">
             <span className="text-white">Prochains </span>
-            <span className="text-transparent bg-clip-text bg-gradient-to-r from-[#652bd1] to-[#0426bd]">
+            <span className="text-transparent bg-clip-text bg-gradient-to-r from-[#652bd1] to-[#5869b9]">
               Événements
             </span>
           </h2>
@@ -101,7 +101,7 @@ export default function EventsSection() {
                 {/* Content */}
                 <div className="relative z-10">
                   <div className="flex items-start justify-between mb-4">
-                    <div className="w-12 h-12 rounded-lg bg-gradient-to-br from-[#652bd1] to-[#0426bd] flex items-center justify-center">
+                    <div className="w-12 h-12 rounded-lg bg-gradient-to-br from-[#652bd1] to-[#5869b9] flex items-center justify-center">
                       <IconComponent size={24} className="text-white" />
                     </div>
                     <span className="text-xs font-semibold px-3 py-1 bg-[#00d9ff]/20 text-[#00d9ff] rounded-full">
@@ -146,7 +146,7 @@ export default function EventsSection() {
         >
           <Link
             href="/events"
-            className="inline-flex items-center gap-2 px-6 py-4 bg-gradient-to-r from-[#652bd1] to-[#0426bd] text-white rounded-xl font-semibold hover:shadow-2xl hover:shadow-[#ff006e]/50 transition-all duration-300"
+            className="inline-flex items-center gap-2 px-5 py-4 bg-gradient-to-r from-[#652bd1] to-[#5869b9] text-white rounded-xl font-semibold hover:shadow-2xl hover:shadow-[#ff006e]/50 transition-all duration-300"
           >
             Consulter le calendrier complet
           </Link>

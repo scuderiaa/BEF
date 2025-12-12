@@ -77,7 +77,7 @@ const transformStyles = [
         >
           <h1 className="text-5xl md:text-7xl font-bold mb-6">
             <span className="text-white">Compétitions & </span>
-            <span className="text-transparent bg-clip-text bg-gradient-to-r from-[#ff006e] to-[#00d9ff]">
+            <span className="text-transparent bg-clip-text bg-gradient-to-r from-[#652bd1] to-[#5869b9]">
               Disciplines
             </span>
           </h1>
@@ -106,7 +106,7 @@ const transformStyles = [
             className="text-4xl md:text-5xl font-bold text-center mb-4"
           >
             <span className="text-white">Types de </span>
-            <span className="text-transparent bg-clip-text bg-gradient-to-r from-[#ff006e] to-[#00d9ff]">
+            <span className="text-transparent bg-clip-text bg-gradient-to-r from-[#652bd1] to-[#5869b9]">
               Compétitions
             </span>
           </motion.h2>
@@ -146,7 +146,7 @@ const transformStyles = [
             className="text-4xl md:text-5xl font-bold text-center mb-4"
           >
             <span className="text-white">Nos Récentes </span>
-            <span className="text-transparent bg-clip-text bg-gradient-to-r from-[#ff006e] to-[#00d9ff]">
+            <span className="text-transparent bg-clip-text bg-gradient-to-r from-[#652bd1] to-[#5869b9]">
               Activités
             </span>
           </motion.h2>

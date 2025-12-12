@@ -60,7 +60,7 @@ export default function NewsSection() {
         >
           <h2 className="text-4xl md:text-5xl font-bold mb-4">
             <span className="text-white">À la </span>
-            <span className="text-transparent bg-clip-text bg-gradient-to-r from-[#652bd1] to-[#0426bd]">
+            <span className="text-transparent bg-clip-text bg-gradient-to-r from-[#652bd1] to-[#5869b9]">
               Une
             </span>
           </h2>
@@ -121,7 +121,7 @@ export default function NewsSection() {
         >
           <Link
             href="/news"
-            className="inline-flex items-center gap-2 px-6 py-3 bg-gradient-to-r from-[#652bd1] to-[#0426bd] backdrop-blur-md border border-white/20 text-white rounded-xl font-semibold hover:bg-white/20 transition-all duration-300"
+            className="inline-flex items-center gap-2 px-6 py-3 bg-gradient-to-r from-[#652bd1] to-[#5869b9] backdrop-blur-md border border-white/20 text-white rounded-xl font-semibold hover:shadow-2xl hover:shadow-[#ff006e]/50 transition-all duration-300"
           >
             Voir toutes les actualités
             <ArrowRight size={20} />

@@ -25,7 +25,7 @@ export default function PartnersSection() {
         >
           <h2 className="text-4xl md:text-5xl font-bold mb-4">
             <span className="text-white">Nos </span>
-            <span className="text-transparent bg-clip-text bg-gradient-to-r from-[#652bd1] to-[#0426bd]">
+            <span className="text-transparent bg-clip-text bg-gradient-to-r from-[#652bd1] to-[#5869b9]">
               Partenaires
             </span>
           </h2>
@@ -77,7 +77,7 @@ export default function PartnersSection() {
           <p className="text-gray-400 mb-6">Vous souhaitez devenir partenaire?</p>
           <a
             href="mailto:burundiesportsfederation@protonmail.com"
-            className="inline-flex items-center gap-2 px-8 py-4 bg-gradient-to-r from-[#652bd1] to-[#0426bd] text-white rounded-lg font-semibold hover:shadow-2xl hover:shadow-[#ff006e]/50 transition-all duration-300"
+            className="inline-flex items-center gap-2 px-8 py-4 bg-gradient-to-r from-[#652bd1] to-[#5869b9] text-white rounded-lg font-semibold hover:shadow-2xl hover:shadow-[#ff006e]/50 transition-all duration-300"
           >
             Nous contacter
           </a>

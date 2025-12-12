@@ -51,8 +51,8 @@ export default function FederationPage() {
       {/* Hero Section */}
       <section className="relative min-h-screen flex items-center justify-center overflow-hidden">
         <div className="absolute inset-0 z-0">
-          <div className="absolute top-20 left-10 w-72 h-72 bg-[#ff006e] rounded-full mix-blend-multiply filter blur-3xl opacity-20 animate-blob" />
-          <div className="absolute top-40 right-10 w-72 h-72 bg-[#00d9ff] rounded-full mix-blend-multiply filter blur-3xl opacity-20 animate-blob animation-delay-2000" />
+          <div className="absolute top-20 left-10 w-72 h-72 bg-[#5706ec] rounded-full mix-blend-multiply filter blur-3xl opacity-20 animate-blob" />
+          <div className="absolute top-40 right-10 w-72 h-72 bg-[#8b9add] rounded-full mix-blend-multiply filter blur-3xl opacity-20 animate-blob animation-delay-2000" />
         </div>
 
         <motion.div
@@ -63,7 +63,7 @@ export default function FederationPage() {
         >
           <h1 className="text-5xl md:text-7xl font-bold mb-6">
             <span className="text-white">La </span>
-            <span className="text-transparent bg-clip-text bg-gradient-to-r from-[#652bd1] to-[#0426bd]">
+            <span className="text-transparent bg-clip-text bg-gradient-to-r from-[#652bd1] to-[#5869b9]">
               Fédération
             </span>
           </h1>
@@ -132,7 +132,7 @@ export default function FederationPage() {
             className="text-4xl md:text-5xl font-bold text-center mb-16"
           >
             <span className="text-white">Nos </span>
-            <span className="text-transparent bg-clip-text bg-gradient-to-r from-[#652bd1] to-[#0426bd]">
+            <span className="text-transparent bg-clip-text bg-gradient-to-r from-[#652bd1] to-[#5869b9]">
               Valeurs
             </span>
           </motion.h2>
@@ -170,7 +170,7 @@ export default function FederationPage() {
             className="text-4xl md:text-5xl font-bold text-center mb-4"
           >
             <span className="text-white">Comité </span>
-            <span className="text-transparent bg-clip-text bg-gradient-to-r from-[#652bd1] to-[#0426bd]">
+            <span className="text-transparent bg-clip-text bg-gradient-to-r from-[#652bd1] to-[#5869b9]">
               Exécutif
             </span>
           </motion.h2>
@@ -207,7 +207,7 @@ export default function FederationPage() {
             className="text-4xl md:text-5xl font-bold text-center mb-4"
           >
             <span className="text-white">Documentation </span>
-            <span className="text-transparent bg-clip-text bg-gradient-to-r from-[#652bd1] to-[#0426bd]">
+            <span className="text-transparent bg-clip-text bg-gradient-to-r from-[#652bd1] to-[#5869b9]">
               Officielle
             </span>
           </motion.h2>
@@ -252,7 +252,7 @@ export default function FederationPage() {
           >
             <Link
               href="#"
-              className="inline-flex items-center gap-2 px-8 py-4 bg-gradient-to-r from-[#652bd1] to-[#0426bd] text-white rounded-lg font-semibold hover:shadow-2xl hover:shadow-[#ff006e]/50 transition-all duration-300"
+              className="inline-flex items-center gap-2 px-8 py-4 bg-gradient-to-r from-[#652bd1] to-[#5869b9] text-white rounded-lg font-semibold hover:shadow-2xl hover:shadow-[#ff006e]/50 transition-all duration-300"
             >
               <Download size={20} />
               Télécharger tous les documents
