@@ -1,3 +1,5 @@
+"use client";
+
 import React, { useEffect, useRef, useState, useId } from 'react';
 
 export interface GlassSurfaceProps {
@@ -192,6 +194,9 @@ const GlassSurface: React.FC<GlassSurfaceProps> = ({
   }, [width, height]);
 
   const supportsSVGFilters = () => {
+    // Only run in the browser
+    if (typeof window === 'undefined' || typeof document === 'undefined') return false;
+
     const isWebkit = /Safari/.test(navigator.userAgent) && !/Chrome/.test(navigator.userAgent);
     const isFirefox = /Firefox/.test(navigator.userAgent);
 
@@ -199,14 +204,23 @@ const GlassSurface: React.FC<GlassSurfaceProps> = ({
       return false;
     }
 
-    const div = document.createElement('div');
-    div.style.backdropFilter = `url(#${filterId})`;
-    return div.style.backdropFilter !== '';
+    try {
+      const div = document.createElement('div');
+      // Use a test assignment to detect support
+      div.style.backdropFilter = `url(#${filterId})`;
+      return div.style.backdropFilter !== '';
+    } catch (e) {
+      return false;
+    }
   };
 
   const supportsBackdropFilter = () => {
-    if (typeof window === 'undefined') return false;
-    return CSS.supports('backdrop-filter', 'blur(10px)');
+    if (typeof window === 'undefined' || typeof CSS === 'undefined') return false;
+    try {
+      return CSS.supports('backdrop-filter', 'blur(10px)');
+    } catch (e) {
+      return false;
+    }
   };
 
   const getContainerStyles = (): React.CSSProperties => {

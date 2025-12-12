@@ -21,8 +21,8 @@ export default function Navbar() {
   }
   return (
     <nav className="fixed left-1/2 top-6 transform -translate-x-1/2 z-50">
+        <div className="flex items-center gap-3 w-full">
       <GlassSurface width={760} height={72} borderRadius={9999} className="px-3 py-2">
-        <div className="flex items-center gap-3">
           {/* Desktop nav */}
           <div className="hidden md:flex items-center gap-2">
             {navItems.map((item, index) => {
@@ -51,15 +51,18 @@ export default function Navbar() {
             })}
           </div>
 
-
           {/* Mobile toggle */}
           <div className="md:hidden ml-2">
             <button onClick={() => setIsOpen(!isOpen)} className="text-white p-2">
               {isOpen ? <X size={20} /> : <Menu size={20} />}
             </button>
           </div>
-        </div>
       </GlassSurface>
+      <GlassSurface width={200} height={72} borderRadius={9999} className="px-3 py-2 ">
+       <Link href='/inscription'className=''>S'inscrire</Link>
+        </GlassSurface>
+        </div>
+      
 
       {/* Mobile menu panel */}
       {isOpen && (
