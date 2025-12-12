@@ -86,10 +86,11 @@ export default function InscriptionPage() {
   // };
 
   return (
-    <div className="w-full bg-[#0f0f1e] min-h-screen flex flex-col items-center py-12 ">
+    <div className="w-full bg-[#0f0f1e] tracking-wide text-white">
       <Navbar/>
-      <NeonGradientCard className='w-full max-w-3xl mt-20'>
-        <form className="w-full tracking-widest bg-neutral-900/60 rounded-xl p-8 backdrop-blur">
+      <div className="flex flex-col items-center py-12">
+        <NeonGradientCard className='w-full max-w-3xl mt-20'>
+          <form className="w-full tracking-widest bg-neutral-900/60 rounded-xl p-8 backdrop-blur">
         <h2 className="text-2xl font-bold text-white mb-6">Formulaire d'inscription d'une équipe</h2>
 
         <div className="grid grid-cols-1 gap-4">
@@ -210,6 +211,7 @@ export default function InscriptionPage() {
         </div>
       </form>
       </NeonGradientCard>
+      </div>
       <Footer/>
     </div>
   );
