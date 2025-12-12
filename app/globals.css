@@ -1,6 +1,9 @@
 @import url('https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap');
 @import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@400..900&display=swap');
 @import "tailwindcss";
+@import "tw-animate-css";
+
+@custom-variant dark (&:is(.dark *));
 
 :root {
   --background: #ffffff;
@@ -14,6 +17,15 @@
   --font-mono: var(--font-geist-mono);
   --font-press-start: 'Press Start 2P', cursive;
   --font-orbitron: 'Orbitron', sans-serif;
+  --animate-background-position-spin: background-position-spin 3000ms infinite alternate;
+  @keyframes background-position-spin {
+  0% {
+    background-position: top center;
+    }
+  100% {
+    background-position: bottom center;
+    }
+  }
 }
 
 @keyframes shine {
@@ -43,5 +55,14 @@ body {
   background: var(--background);
   color: var(--foreground);
   font-family: var(--font-orbitron), system-ui, -apple-system, sans-serif;
-  
+
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+  body {
+    @apply bg-background text-foreground;
+  }
 }

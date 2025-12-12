@@ -2,7 +2,9 @@
 
 import { useState } from 'react';
 // import { supabase } from '@/lib/supabaseClient';
-
+import Navbar from '@/components/Navbar';
+import Footer from '@/components/Footer';
+import { NeonGradientCard } from '@/components/ui/neon-gradient-card';
 export default function InscriptionPage() {
   const [owner, setOwner] = useState('');
   const [team, setTeam] = useState('');
@@ -28,7 +30,7 @@ export default function InscriptionPage() {
   //   });
   //   if (error) throw error;
   //   const { data: publicData } = supabase.storage.from('inscriptions').getPublicUrl(filePath);
-  //   return publicData.publicUrl;
+  //   return pub/>licData.publicUrl;
   // };
 
   // const handleSubmit = async (e: React.FormEvent) => {
@@ -84,9 +86,11 @@ export default function InscriptionPage() {
   // };
 
   return (
-    <div className="w-full bg-[#0f0f1e] tracking-widest min-h-screen flex items-center justify-center py-12">
-      <form className="w-full max-w-3xl bg-neutral-900/60 border border-white/10 rounded-xl p-8 backdrop-blur">
-        <h2 className="text-2xl font-bold text-white mb-6">Formulaire d'inscription</h2>
+    <div className="w-full bg-[#0f0f1e] min-h-screen flex flex-col items-center py-12 ">
+      <Navbar/>
+      <NeonGradientCard className='w-full max-w-3xl mt-20'>
+        <form className="w-full tracking-widest bg-neutral-900/60 rounded-xl p-8 backdrop-blur">
+        <h2 className="text-2xl font-bold text-white mb-6">Formulaire d'inscription d'une équipe</h2>
 
         <div className="grid grid-cols-1 gap-4">
           <div>
@@ -126,7 +130,7 @@ export default function InscriptionPage() {
             />
             <label
               htmlFor="affiliation-file"
-              className="inline-flex items-center px-3 py-2 bg-linear-to-r from-[#ff006e] to-[#00d9ff] text-white rounded cursor-pointer text-sm"
+              className="inline-flex items-center px-3 py-2 bg-linear-to-r from-[#ec8a3a] to-[#00d9ff] text-white rounded cursor-pointer text-sm"
             >
               Choisir un fichier
             </label>
@@ -143,7 +147,7 @@ export default function InscriptionPage() {
               type="file"
               className="hidden"
             />
-            <label htmlFor="statutes-file" className="inline-flex items-center px-3 py-2 bg-linear-to-r from-[#ff006e] to-[#00d9ff] text-white rounded cursor-pointer text-sm">
+            <label htmlFor="statutes-file" className="inline-flex items-center px-3 py-2 bg-linear-to-r from-[#ec8a3a] to-[#00d9ff] text-white rounded cursor-pointer text-sm">
               Choisir un fichier
             </label>
             <span className="ml-3 text-sm text-white">{statutesFile ? statutesFile.name : 'Aucun fichier sélectionné'}</span>
@@ -159,7 +163,7 @@ export default function InscriptionPage() {
               type="file"
               className="hidden"
             />
-            <label htmlFor="members-file" className="inline-flex items-center px-3 py-2 bg-linear-to-r from-[#ff006e] to-[#00d9ff] text-white rounded cursor-pointer text-sm">
+            <label htmlFor="members-file" className="inline-flex items-center px-3 py-2 bg-linear-to-r from-[#ec8a3a] to-[#00d9ff] text-white rounded cursor-pointer text-sm">
               Choisir un fichier
             </label>
             <span className="ml-3 text-sm text-white">{membersFile ? membersFile.name : 'Aucun fichier sélectionné'}</span>
@@ -175,7 +179,7 @@ export default function InscriptionPage() {
               type="file"
               className="hidden"
             />
-            <label htmlFor="engagement-file" className="inline-flex items-center px-3 py-2 bg-linear-to-r from-[#ff006e] to-[#00d9ff] text-white rounded cursor-pointer text-sm">
+            <label htmlFor="engagement-file" className="inline-flex items-center px-3 py-2 bg-linear-to-r from-[#ec8a3a] to-[#00d9ff] text-white rounded cursor-pointer text-sm">
               Choisir un fichier
             </label>
             <span className="ml-3 text-sm text-white">{engagementFile ? engagementFile.name : 'Aucun fichier sélectionné'}</span>
@@ -191,7 +195,7 @@ export default function InscriptionPage() {
               type="file"
               className="hidden"
             />
-            <label htmlFor="payment-file" className="inline-flex items-center px-3 py-2 bg-linear-to-r from-[#ff006e] to-[#00d9ff] text-white rounded cursor-pointer text-sm">
+            <label htmlFor="payment-file" className="inline-flex items-center px-3 py-2 bg-linear-to-r from-[#ec8a3a] to-[#00d9ff] text-white rounded cursor-pointer text-sm">
               Choisir un fichier
             </label>
             <span className="ml-3 text-sm text-white">{paymentFile ? paymentFile.name : 'Aucun fichier sélectionné'}</span>
@@ -199,12 +203,14 @@ export default function InscriptionPage() {
         </div>
 
         <div className="mt-6 flex items-center gap-4">
-          <button disabled={loading} type="submit" className="px-4 py-2 bg-linear-to-r from-[#ff006e] to-[#00d9ff] text-white rounded font-semibold disabled:opacity-60">
+          <button disabled={loading} type="submit" className="w-full px-4 py-4 bg-linear-to-r from-[#ec8a3a] to-[#00d9ff] text-white rounded-full font-semibold disabled:opacity-60">
             {loading ? 'Envoi...' : 'Envoyer l\'inscription'}
           </button>
           {message && <div className="text-sm text-white">{message}</div>}
         </div>
       </form>
+      </NeonGradientCard>
+      <Footer/>
     </div>
   );
 }
