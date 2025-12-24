@@ -2,6 +2,8 @@
 @import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@400..900&display=swap');
 @import "tailwindcss";
 
+@custom-variant dark (&:is(.dark *));
+
 :root {
   --background: #ffffff;
   --foreground: #171717;
@@ -10,10 +12,21 @@
 @theme inline {
   --color-background: var(--background);
   --color-foreground: var(--foreground);
+  --color-border: #e5e7eb;
+  --color-ring: #000000;
   --font-sans: var(--font-geist-sans);
   --font-mono: var(--font-geist-mono);
   --font-press-start: 'Press Start 2P', cursive;
   --font-orbitron: 'Orbitron', sans-serif;
+  --animate-background-position-spin: background-position-spin 3000ms infinite alternate;
+  @keyframes background-position-spin {
+  0% {
+    background-position: top center;
+    }
+  100% {
+    background-position: bottom center;
+    }
+  }
 }
 
 @keyframes shine {
@@ -43,5 +56,11 @@ body {
   background: var(--background);
   color: var(--foreground);
   font-family: var(--font-orbitron), system-ui, -apple-system, sans-serif;
-  
+
+}
+
+@layer base {
+  body {
+    @apply bg-background text-foreground;
+  }
 }

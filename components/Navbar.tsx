@@ -32,7 +32,7 @@ export default function Navbar() {
                   <motion.button
                     whileHover={{ scale: 1.03 }}
                     whileTap={{ scale: 0.98 }}
-                    className={`relative flex items-center gap-3 px-5 py-2 text-sm font-semibold transition-all ${active ? ' text-white shadow-lg' : 'text-white/85 '} rounded-full whitespace-nowrap`} 
+                    className={`relative flex items-center gap-3 px-5 py-2 text-sm font-semibold transition-all hover:cursor-pointer ${active ? ' text-white shadow-lg' : 'text-white/85 '} rounded-full whitespace-nowrap`} 
                   >
                     <span className="opacity-95 text-xl">{item.icon}</span>
                     <span className="hidden lg:inline-block whitespace-nowrap relative">
@@ -58,9 +58,11 @@ export default function Navbar() {
             </button>
           </div>
       </GlassSurface>
+      <Link href='/inscription' className='hover:text-xl hover:scale-95 transition-all'>
       <GlassSurface width={200} height={72} borderRadius={9999} className="px-3 py-2 ">
-       <Link href='/inscription'className=''>S'inscrire</Link>
+       S'inscrire
         </GlassSurface>
+        </Link>
         </div>
       
 
