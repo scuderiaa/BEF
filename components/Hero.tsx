@@ -41,6 +41,7 @@ export default function Hero() {
         animate="visible"
         className="relative z-10 max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 text-center"
       >
+        
         {/* Badge */}
         <motion.div variants={itemVariants} className="mb-6 flex items-center justify-center ">
           <span className="inline-block px-4 py-2 bg-white/10 backdrop-blur-md border border-white/20 rounded-full text-sm font-semibold text-transparent bg-clip-text bg-linear-to-r from-[#ff006e] to-[#00d9ff] ">
@@ -51,6 +52,7 @@ export default function Hero() {
         {/* Main Title */}
         <motion.h1
           variants={itemVariants}
+          
           className="text-5xl md:text-5xl font-bold mb-6 leading-tight"
         >
           <span className='font-press-start text-gray-400 bg-clip-text bg-linear-to-r from-[#ff006e] to-[#00d9ff]'>
@@ -62,7 +64,6 @@ export default function Hero() {
       animationDuration={0.5}
       pauseBetweenAnimations={1}
 />
-         
           </span>
         </motion.h1>
 
@@ -73,10 +74,10 @@ export default function Hero() {
           <p className='font-bold'>Unir, encadrer et élever les talents du gaming burundais. Découvrez les opportunités locales, régionales et internationales.</p>
         
         </motion.div>
-        <motion.div
+        {/* <motion.div
           variants={itemVariants}
           className="flex flex-col sm:flex-row gap-4 justify-center mb-12"
-        >
+        > */}
           {/* <Link
             href="/membership"
             className="px-8 py-4 bg-linear-to-r from-[#ff006e] to-[#00d9ff] text-white rounded-lg font-semibold hover:shadow-2xl hover:shadow-[#ff006e]/50 transition-all duration-300 flex items-center justify-center gap-2 group"
@@ -93,7 +94,7 @@ export default function Hero() {
             S'inscrire à un événement
             <ArrowRight size={20} />
           </Link> */}
-        </motion.div>
+        {/* </motion.div> */}
 
         {/* Stats */}
         {/* <motion.div

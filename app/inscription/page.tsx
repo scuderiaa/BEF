@@ -88,6 +88,9 @@ export default function InscriptionPage() {
   return (
     <div className="w-full bg-[#0f0f1e] tracking-wide text-white">
       <Navbar/>
+      <div>
+        {/* Instructions pour ou allez trouver les fichers templates */}
+      </div>
       <div className="flex flex-col items-center py-12">
         <NeonGradientCard className='w-full max-w-3xl mt-20'>
           <form className="w-full tracking-widest bg-neutral-900/60 rounded-xl p-8 backdrop-blur">
@@ -203,8 +206,8 @@ export default function InscriptionPage() {
           </div>
         </div>
 
-        <div className="mt-6 flex items-center gap-4">
-          <button disabled={loading} type="submit" className="w-full px-4 py-4 bg-linear-to-r from-[#652bd1] to-[#5869b9] hover:scale-110 hover:text-sm transition-all hover:cursor-pointer text-white rounded-full font-semibold disabled:opacity-60">
+        <div className="mt-6 max-w-xl mx-auto hover:max-w-full transiton-all duration-200 flex items-center gap-4">
+          <button disabled={loading} type="submit" className="w-full px-4 py-4 bg-linear-to-r from-[#652bd1] to-[#5869b9] hover:cursor-pointer text-white rounded-full font-semibold disabled:opacity-60">
             {loading ? 'Envoi...' : 'Envoyer l\'inscription'}
           </button>
           {message && <div className="text-sm text-white">{message}</div>}
